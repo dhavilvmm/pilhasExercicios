@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\pilhasEsteban\ex2\bin\Debug\net10.0\ex2.exe
+C:\Users\User\Desktop\pilhasEsteban\ex2\bin\Debug\net10.0\ex2.deps.json
+C:\Users\User\Desktop\pilhasEsteban\ex2\bin\Debug\net10.0\ex2.runtimeconfig.json
+C:\Users\User\Desktop\pilhasEsteban\ex2\bin\Debug\net10.0\ex2.dll
+C:\Users\User\Desktop\pilhasEsteban\ex2\bin\Debug\net10.0\ex2.pdb
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.AssemblyInfo.cs
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.dll
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\refint\ex2.dll
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.pdb
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ex2.genruntimeconfig.cache
+C:\Users\User\Desktop\pilhasEsteban\ex2\obj\Debug\net10.0\ref\ex2.dll
